@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#F7F6F0">
+<title>善器仓 - 个人数字工作台 & 效率工具门户 | 能荣志合</title>
+<meta name="description" content="工欲善其事，必先利其器；坐拥良器，万事可期。善器仓是能荣志合旗下打造的一站式个人数字工作台与效率导航门户，集成任务看板 (FocusFlow)、人情世故管理、聚合搜索与高频网址导航，助力高效工作与智慧生活。">
+<meta name="keywords" content="善器仓, 能荣志合, 数字工作台, 个人导航, 任务看板, FocusFlow, 效率工具, 网址导航, 智慧办公">
+<meta name="author" content="能荣志合">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=3.13">
+<link rel="stylesheet" href="css/modules.css?v=3.13">
+</head>
+<body>
+
+<!-- Ambient Background Layers -->
+<div class="bg-ambient"></div>
+<div class="bg-grid"></div>
+<div class="orb o1"></div>
+<div class="orb o2"></div>
+<div class="orb o3"></div>
+
+<div class="app" id="app">
+
+  <!-- ==================== Sidebar ==================== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand-mini">
+      <div class="brand-logo">善</div>
+      <div class="brand-text">
+        <div class="brand-name">善器仓</div>
+        <div class="brand-tagline">能荣志合 · 个人数字门户</div>
+      </div>
+      <button class="sidebar-collapse-btn" id="sidebarCollapse" title="折叠/展开侧栏">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="nav-section-title">工作台</div>
+    <nav class="nav">
+      <a class="nav-item active" data-route="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9M5 10v10h14V10"/></svg>
+        <span class="nav-label">私人控制台</span>
+      </a>
+      <a class="nav-item" data-route="knowledge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h11a3 3 0 013 3v13H7a3 3 0 01-3-3V4z"/></svg>
+        <span class="nav-label">知识库</span>
+      </a>
+      <a class="nav-item" data-route="diary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 00-4 10.5V17h8v-3.5A6 6 0 0012 3z"/></svg>
+        <span class="nav-label">AI 日记</span>
+      </a>
+      <a class="nav-item" data-href="https://yun.smartisan.com/#/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18v12H3z"/><path d="M3 11h18M7 15h4"/><circle cx="17" cy="15" r="1"/></svg>
+        <span class="nav-label">锤子便签</span>
+      </a>
+      <a class="nav-item" data-href="https://user.51.la/login?source=v6&redirect=https%3A%2F%2Fv6.51.la%2Fuser%2Fapplication" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-5"/><circle cx="20" cy="9" r="1.5"/></svg>
+        <span class="nav-label">51la统计</span>
+      </a>
+      <a class="nav-item" data-href="https://www.aizhan.com/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+        <span class="nav-label">爱站</span>
+      </a>
+    </nav>
+
+    <div class="nav-section-title">效率工具</div>
+    <nav class="nav">
+      <a class="nav-item" data-route="social" data-href="https://renqingshigu.nengrongzhihe.com" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+        <span class="nav-label">人情世故</span>
+      </a>
+      <a class="nav-item nav-item-ff" data-href="https://todo.nengrongzhihe.com" target="_blank" rel="noopener" title="FocusFlow 任务看板">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+        <span class="nav-label">任务看板</span>
+        <span class="nav-badge" title="核心应用"></span>
+      </a>
+      <a class="nav-item" data-route="finance">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18v12H3z"/><path d="M3 11h18M7 15h4"/></svg>
+        <span class="nav-label">记账本</span>
+      </a>
+      <a class="nav-item" data-route="habit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+        <span class="nav-label">习惯打卡</span>
+      </a>
+      <a class="nav-item" data-route="bookmark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4V3z"/></svg>
+        <span class="nav-label">快捷书签</span>
+      </a>
+      <a class="nav-item" data-route="calc">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M9 11h.01M13 11h.01M9 15h.01M13 15h.01"/></svg>
+        <span class="nav-label">计算换算</span>
+      </a>
+      <a class="nav-item" data-route="qrcode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7M14 21h7"/></svg>
+        <span class="nav-label">网址转二维码</span>
+      </a>
+    </nav>
+
+    <div class="nav-section-title">珍藏库</div>
+    <nav class="nav">
+      <a class="nav-item" data-route="skills">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3l1.5 4.5L11 9l-4.5 1.5L5 15l-1.5-4.5L-1 9l4.5-1.5z" transform="translate(7,0)"/><path d="M19 14l.8 2.4L22 17l-2.2.6L19 20l-.8-2.4L16 17l2.2-.6z"/></svg>
+        <span class="nav-label">珍藏 Skills</span>
+      </a>
+      <a class="nav-item" data-route="cheatsheet">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l6-6-6-6M12 19h8"/></svg>
+        <span class="nav-label">常用命令</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-foot" id="sidebarFoot" title="点击管理数据备份">
+      <div class="sidebar-foot-text">
+        <div class="foot-row">
+          <span class="sync-dot" title="数据已本地加密"></span>
+          <span>数据已本地加密</span>
+        </div>
+        <div class="foot-sub">点击备份 / 恢复数据</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== Main ==================== -->
+  <main class="main" id="main">
+    <header class="topbar">
+      <button class="icon-btn" id="toggleSidebar" title="折叠侧栏">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+      <h1 id="viewTitle">私人控制台<span class="sub">工欲善其事，必先利其器</span></h1>
+      <div class="spacer"></div>
+      <button class="icon-btn layout-lock-btn" id="btnLayoutLock" title="自定义布局 (解锁后可拖拽排序)">
+        <svg class="icon-locked" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>
+        <svg class="icon-unlocked" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 017.5-2"/></svg>
+      </button>
+      <button class="icon-btn" id="btnImport" title="导入数据">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+      </button>
+      <button class="icon-btn" id="btnExport" title="导出备份">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+      </button>
+      <button class="icon-btn" id="btnSettings" title="设置">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+      </button>
+    </header>
+
+    <!-- ===== Home View (5 大核心区块 · 可拖拽) ===== -->
+    <section class="view active" data-view="home">
+      <div class="home-wrap" id="homeModules">
+
+        <!-- Block 1: Header -->
+        <div class="drag-module" data-module="hero" draggable="true">
+          <div class="drag-handle" title="拖拽排序"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg></div>
+          <header class="home-header">
+            <div class="brand-group">
+              <h1 class="brand-title">善器仓</h1>
+              <p class="brand-slogan">工欲善其事，必先利其器；坐拥良器，万事可期。</p>
+            </div>
+            <div class="clock-widget">
+              <span class="clock-time" id="clockTime">--:--</span>
+              <span class="clock-date" id="clockDate">--月--日 星期-</span>
+            </div>
+          </header>
+        </div>
+
+        <!-- Block 2: Search -->
+        <div class="drag-module" data-module="search" draggable="true">
+          <div class="drag-handle" title="拖拽排序"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg></div>
+          <div class="search-section">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+              <input type="text" id="searchInput" placeholder="输入关键字，选择搜索引擎搜索…" autocomplete="off">
+              <div class="seg-control" id="searchSeg" data-active="baidu">
+                <div class="seg-indicator"></div>
+                <button class="seg-btn active" data-engine="baidu">百度</button>
+                <button class="seg-btn" data-engine="google">Google</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Block 3: 常用网址导航 (独立区块，上移) -->
+        <div class="drag-module" data-module="topnav" draggable="true">
+          <div class="drag-handle" title="拖拽排序"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg></div>
+          <div class="top8-panel">
+            <div class="panel-head">
+              <h3>常用网址导航</h3>
+              <button class="btn-ghost-sm" id="editTop8">编辑</button>
+            </div>
+            <div class="top8-grid" id="top8Grid"></div>
+          </div>
+        </div>
+
+        <!-- Block 4: Core Apps (4 Widgets) -->
+        <div class="drag-module" data-module="coreapps" draggable="true">
+          <div class="drag-handle" title="拖拽排序"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg></div>
+          <div class="core-apps" id="coreApps">
+            <!-- Widgets rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Block 5: 快捷便签 (独立区块) -->
+        <div class="drag-module" data-module="note" draggable="true">
+          <div class="drag-handle" title="拖拽排序"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg></div>
+          <div class="note-panel">
+            <div class="panel-head">
+              <h3>📝 快捷便签</h3>
+            </div>
+            <textarea id="quickNote" placeholder="随手记录灵感与待办…实时保存"></textarea>
+            <div class="note-meta">
+              <span id="noteMeta">0 字</span>
+              <span class="chip ok" id="noteStatus">已保存</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Block 6: 更多分类导航 (Expandable Drawer) -->
+        <div class="drag-module" data-module="drawer" draggable="true">
+          <div class="drag-handle" title="拖拽排序"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg></div>
+          <div class="drawer" id="navDrawer">
+            <button class="drawer-toggle" id="drawerToggle">
+              <span class="drawer-toggle-text">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                更多分类导航
+              </span>
+              <svg class="drawer-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="drawer-body" id="drawerBody">
+              <div class="drawer-tabs" id="drawerTabs">
+                <button class="drawer-tab active" data-cat="AI 工具">🤖 AI 工具</button>
+                <button class="drawer-tab" data-cat="自媒体平台">📱 自媒体平台</button>
+                <button class="drawer-tab" data-cat="办公协作">💼 办公协作</button>
+                <button class="drawer-tab" data-cat="媒体娱乐">🎬 媒体娱乐</button>
+                <button class="drawer-tab" data-cat="开发工具">🛠 开发工具</button>
+                <button class="drawer-tab" data-cat="搜索引擎">🔍 搜索引擎</button>
+                <button class="drawer-tab" data-cat="新闻资讯">📰 新闻资讯</button>
+              </div>
+              <div class="drawer-grid" id="drawerGrid"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Block 7: 能荣志合生态 (可折叠) -->
+        <div class="drag-module" data-module="ecosystem" draggable="true">
+          <div class="drag-handle" title="拖拽排序"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg></div>
+          <div class="drawer eco-drawer" id="ecoDrawer">
+            <button class="drawer-toggle" id="ecoToggle">
+              <span class="drawer-toggle-text">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>
+                能荣志合生态
+              </span>
+              <svg class="drawer-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="drawer-body" id="ecoBody">
+              <div class="ecosystem-grid" id="ecosystemGrid"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== FocusFlow Modal Iframe (Hidden by default) ===== -->
+    <div class="modal-mask" id="ffModalMask">
+      <div class="modal modal-xl" id="ffModalBox">
+        <div class="modal-head">
+          <div class="modal-head-left">
+            <span class="core-badge">📌 核心应用</span>
+            <h3>FocusFlow · 任务看板</h3>
+          </div>
+          <div class="modal-head-right">
+            <a class="btn sm" href="https://todo.nengrongzhihe.com" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><path d="M15 3h6v6M10 14L21 3"/></svg>
+              新标签打开
+            </a>
+            <button class="icon-btn" data-ff-close title="关闭">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="modal-body modal-body-embed">
+          <iframe src="about:blank" id="ffModalIframe" allow="fullscreen" loading="lazy" title="FocusFlow" sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Knowledge View ===== -->
+    <section class="view" data-view="knowledge">
+      <div class="kb-layout">
+        <aside class="kb-sidebar card">
+          <div class="row between" style="padding:14px 14px 8px">
+            <span class="card-title">我的笔记</span>
+            <button class="btn sm primary icon" id="kbNew" title="新建">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+          </div>
+          <div class="kb-search"><input type="text" class="input" id="kbSearch" placeholder="搜索笔记…"></div>
+          <ul class="kb-list" id="kbList"></ul>
+        </aside>
+        <div class="kb-editor card pad" id="kbEditor">
+          <div class="empty">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/></svg>
+            <p>选择或新建一篇笔记开始书写</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AI Diary View ===== -->
+    <section class="view" data-view="diary">
+      <div class="diary-layout">
+        <div class="card pad">
+          <div class="card-title mb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 00-4 10.5V17h8v-3.5A6 6 0 0012 3z"/><path d="M9 21h6"/></svg>
+            今日心得
+          </div>
+          <textarea class="textarea" id="diaryInput" placeholder="写下今天的经历、感悟或收获…" style="min-height:180px"></textarea>
+          <div class="muted-divider"></div>
+          <div class="card-title mb-s">今日完成的任务</div>
+          <div id="diaryTodos" class="diary-todos"></div>
+          <div class="row gap mt">
+            <button class="btn primary" id="diaryGen">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3v4M3 5h4M6 17v4M4 19h4M13 3l2.5 7.5L23 13l-7.5 2.5L13 23l-2.5-7.5L3 13l7.5-2.5z"/></svg>
+              生成 AI 日记
+            </button>
+            <button class="btn" id="diarySave">保存到日记本</button>
+          </div>
+        </div>
+        <div class="card pad">
+          <div class="row between mb">
+            <div class="card-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+              AI 复盘日记
+            </div>
+            <span class="chip info" id="diaryDate"></span>
+          </div>
+          <div class="diary-output" id="diaryOutput">
+            <div class="empty">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 3l2.5 7.5L23 13l-7.5 2.5L13 23l-2.5-7.5L3 13l7.5-2.5z"/></svg>
+              <p>填写心得后点击「生成 AI 日记」</p>
+            </div>
+          </div>
+          <div class="diary-history" id="diaryHistory"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Finance View ===== -->
+    <section class="view" data-view="finance">
+      <div class="fin-stats" id="finStats"></div>
+      <div class="grid-2">
+        <div class="card pad">
+          <div class="card-title mb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            记一笔
+          </div>
+          <div class="tabs mb" id="finTypeTabs">
+            <button class="tab active" data-type="expense">支出</button>
+            <button class="tab" data-type="income">收入</button>
+          </div>
+          <div class="field">
+            <label>金额</label>
+            <input type="number" class="input" id="finAmount" placeholder="0.00" step="0.01">
+          </div>
+          <div class="field">
+            <label>分类</label>
+            <div class="fin-tags" id="finTags"></div>
+          </div>
+          <div class="field">
+            <label>备注</label>
+            <input type="text" class="input" id="finNote" placeholder="可选">
+          </div>
+          <button class="btn primary" id="finAdd" style="width:100%">记一笔</button>
+        </div>
+        <div class="card pad">
+          <div class="row between mb">
+            <div class="card-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18M7 14l4-4 4 4 5-5"/></svg>
+              月度收支
+            </div>
+            <span class="t-dim" id="finMonthLabel"></span>
+          </div>
+          <canvas id="finChart" height="220"></canvas>
+        </div>
+      </div>
+      <div class="card pad mt">
+        <div class="row between mb">
+          <div class="card-title">最近记录</div>
+          <button class="btn sm ghost" id="finClear">清空记录</button>
+        </div>
+        <div class="fin-list" id="finList"></div>
+      </div>
+    </section>
+
+    <!-- ===== Habit View ===== -->
+    <section class="view" data-view="habit">
+      <div class="row between mb">
+        <div class="card-title">习惯打卡</div>
+        <button class="btn sm" id="habitAdd">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+          新建习惯
+        </button>
+      </div>
+      <div class="habit-grid" id="habitGrid"></div>
+    </section>
+
+    <!-- ===== Bookmark View ===== -->
+    <section class="view" data-view="bookmark">
+      <div class="card pad">
+        <div class="row between mb">
+          <div class="card-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4V3z"/></svg>
+            快捷书签
+          </div>
+          <button class="btn sm" id="bmAdd">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            添加书签
+          </button>
+        </div>
+        <div class="bm-grid" id="bmGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Calculator View ===== -->
+    <section class="view" data-view="calc">
+      <div class="calc-layout">
+        <div class="card pad">
+          <div class="card-title mb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6"/></svg>
+            标准计算器
+          </div>
+          <div class="calc-screen" id="calcScreen">0</div>
+          <div class="calc-keys" id="calcKeys"></div>
+        </div>
+        <div class="card pad">
+          <div class="card-title mb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 16V4M7 4l-3 3M7 4l3 3M17 8v12M17 20l-3-3M17 20l3-3"/></svg>
+            单位换算
+          </div>
+          <div class="tabs mb" id="convTabs">
+            <button class="tab active" data-conv="length">长度</button>
+            <button class="tab" data-conv="weight">重量</button>
+            <button class="tab" data-conv="temp">温度</button>
+            <button class="tab" data-conv="currency">汇率</button>
+          </div>
+          <div class="conv-row">
+            <input type="number" class="input" id="convValue" value="1">
+            <select class="select" id="convFrom"></select>
+          </div>
+          <div class="conv-eq">=</div>
+          <div class="conv-row">
+            <input type="text" class="input" id="convResult" readonly>
+            <select class="select" id="convTo"></select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills View ===== -->
+    <section class="view" data-view="skills">
+      <div class="skills-layout">
+        <div class="skills-header">
+          <div class="skills-header-text">
+            <h2>珍藏 Skills</h2>
+            <p>高频 AI 技能 · 一键复制 Prompt · 即取即用</p>
+          </div>
+          <span class="chip info" id="skillsCount">5 项技能</span>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Cheatsheet View ===== -->
+    <section class="view" data-view="cheatsheet">
+      <div class="cheat-layout">
+        <div class="cheat-header">
+          <div class="cheat-header-text">
+            <h2>常用命令</h2>
+            <p>高频命令速查 · 一键复制 · 即取即用</p>
+          </div>
+          <span class="chip info" id="cheatCount">14 条命令</span>
+        </div>
+        <div class="cheat-tabs" id="cheatTabs"></div>
+        <div class="cheat-grid" id="cheatGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== QR Code View ===== -->
+    <section class="view" data-view="qrcode">
+      <div class="qr-layout">
+        <div class="card pad">
+          <div class="card-title mb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg>
+            输入内容
+          </div>
+          <div class="field">
+            <label>网址或文本</label>
+            <textarea class="textarea" id="qrInput" placeholder="输入网址或文本，自动生成二维码…&#10;如：https://nengrongzhihe.com" style="min-height:72px;resize:vertical"></textarea>
+          </div>
+          <div class="field">
+            <label>短链转换</label>
+            <div class="qr-shorten-row">
+              <button class="btn sm" id="qrShorten">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+                转为短链
+              </button>
+              <span class="qr-shorten-hint">长链接 → is.gd 短链</span>
+            </div>
+            <div class="qr-shorten-result" id="qrShortenResult" style="display:none">
+              <input class="input" id="qrShortUrl" readonly>
+              <button class="btn sm" id="qrCopyShort" title="复制短链">复制</button>
+              <button class="btn sm primary" id="qrUseShort" title="用短链生成二维码">应用</button>
+            </div>
+          </div>
+          <div class="field">
+            <label>尺寸</label>
+            <div class="tabs" id="qrSize">
+              <button class="tab" data-size="128">128px</button>
+              <button class="tab active" data-size="256">256px</button>
+              <button class="tab" data-size="512">512px</button>
+            </div>
+          </div>
+          <div class="field">
+            <label>容错级别</label>
+            <div class="tabs" id="qrEc">
+              <button class="tab" data-ec="L">L · 7%</button>
+              <button class="tab active" data-ec="M">M · 15%</button>
+              <button class="tab" data-ec="Q">Q · 25%</button>
+              <button class="tab" data-ec="H">H · 30%</button>
+            </div>
+          </div>
+          <div class="field">
+            <label>颜色</label>
+            <div class="qr-color-row">
+              <div class="qr-color-item">
+                <span class="qr-color-label">前景色</span>
+                <input type="color" id="qrDarkColor" value="#0C0C0C" class="qr-color-picker">
+              </div>
+              <div class="qr-color-item">
+                <span class="qr-color-label">背景色</span>
+                <input type="color" id="qrLightColor" value="#FFFFFF" class="qr-color-picker">
+              </div>
+            </div>
+          </div>
+          <div class="muted-divider"></div>
+          <div class="field">
+            <label>点阵样式</label>
+            <div class="tabs" id="qrStyle">
+              <button class="tab active" data-style="square">方块</button>
+              <button class="tab" data-style="rounded">圆角</button>
+              <button class="tab" data-style="dot">圆点</button>
+            </div>
+          </div>
+          <div class="field">
+            <label>渐变填色</label>
+            <div class="qr-gradient-row">
+              <label class="qr-switch">
+                <input type="checkbox" id="qrGradientToggle">
+                <span class="qr-switch-slider"></span>
+              </label>
+              <div class="qr-gradient-colors" id="qrGradientColors" style="display:none">
+                <div class="qr-color-item">
+                  <span class="qr-color-label">起始</span>
+                  <input type="color" id="qrGradStart" value="#2CA77F" class="qr-color-picker">
+                </div>
+                <div class="qr-color-item">
+                  <span class="qr-color-label">结束</span>
+                  <input type="color" id="qrGradEnd" value="#5BC98A" class="qr-color-picker">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label>中心 Logo</label>
+            <div class="qr-logo-row">
+              <input type="file" id="qrLogoFile" accept="image/*" style="display:none">
+              <button class="btn sm" id="qrLogoUpload">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                上传 Logo
+              </button>
+              <button class="btn sm ghost" id="qrLogoRemove" style="display:none">移除</button>
+              <span class="qr-logo-hint" id="qrLogoHint">建议 H 级容错</span>
+            </div>
+          </div>
+        </div>
+        <div class="card pad">
+          <div class="card-title mb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+            二维码预览
+          </div>
+          <div class="qr-preview">
+            <div class="qr-placeholder" id="qrPlaceholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:48px;height:48px"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7M14 21h7"/></svg>
+              <p>输入内容后自动生成二维码</p>
+            </div>
+            <canvas id="qrCanvas" style="display:none"></canvas>
+          </div>
+          <div class="qr-actions" id="qrActions" style="display:none">
+            <button class="btn primary" id="qrDownload">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+              下载 PNG
+            </button>
+            <button class="btn" id="qrCopy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+              复制图片
+            </button>
+          </div>
+          <div class="muted-divider"></div>
+          <div class="row between mb-s">
+            <span class="card-title" style="font-size:13px">最近生成</span>
+            <button class="btn sm ghost" id="qrClearHistory">清空</button>
+          </div>
+          <div class="qr-history" id="qrHistory"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- Modal mount (for settings, forms) -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<!-- Toast mount -->
+<div class="toast-wrap" id="toastWrap"></div>
+
+<!-- hidden file input for import -->
+<input type="file" id="fileInput" accept="application/json" style="display:none">
+
+<!-- Libs -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.6/dist/purify.min.js"></script>
+<!-- App -->
+<script src="js/app.js?v=3.13"></script>
+<script src="js/home.js?v=3.13"></script>
+<script src="js/focusflow.js?v=3.13"></script>
+<script src="js/knowledge.js?v=3.13"></script>
+<script src="js/aidiary.js?v=3.13"></script>
+<script src="js/finance.js?v=3.13"></script>
+<script src="js/habit.js?v=3.13"></script>
+<script src="js/tools.js?v=3.13"></script>
+<script src="js/skills.js?v=3.13"></script>
+<script src="js/cheatsheet.js?v=3.13"></script>
+</body>
+</html>
